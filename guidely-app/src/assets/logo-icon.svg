@@ -1,0 +1,35 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1D3557;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ECDC4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="60" cy="60" r="55" fill="white"/>
+  
+  <!-- Outer decorative ring -->
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#5FBEBD" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Location pin with check -->
+  <g transform="translate(60, 50)">
+    <!-- Pin shape -->
+    <path d="M 0 -25 C -10 -25 -18 -17 -18 -7 C -18 5 0 25 0 25 C 0 25 18 5 18 -7 C 18 -17 10 -25 0 -25 Z" 
+          fill="url(#iconGradient)"/>
+    
+    <!-- Check mark inside pin -->
+    <path d="M -7 -10 L -3 -6 L 7 -16" 
+          stroke="white" 
+          stroke-width="4" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" 
+          fill="none"/>
+  </g>
+  
+  <!-- Compass points -->
+  <circle cx="60" cy="5" r="3" fill="#4ECDC4"/>
+  <circle cx="115" cy="60" r="3" fill="#4ECDC4"/>
+  <circle cx="60" cy="115" r="3" fill="#4ECDC4"/>
+  <circle cx="5" cy="60" r="3" fill="#4ECDC4"/>
+</svg>

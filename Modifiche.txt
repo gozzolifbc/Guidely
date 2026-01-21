@@ -1,0 +1,57 @@
+Modifiche richieste dal mockup
+
+- Anagrafica/Accesso: 
+    aggiungere partita IVA; 
+    ri-autenticazione (anche biometrica) possibile; 
+    link diretto a telefono/WhatsApp dell’agenzia selezionata.
+- Dashboard/Home: 
+    data del giorno in evidenza; 
+    rinominare “Servizi di oggi” in “Agenda” e 
+    spostare “Agenda”/“Nuovo servizio” sopra “Prossimi servizi”; 
+    notifiche ok da specializzare per stati; 
+    rimuovere compensi in fondo.
+- Agenda/Calendario: 
+    viste giorno/settimana/mese con colori per stato; 
+    default desiderato settimanale ma ricordare ultima vista; 
+    filtro per stato (da confermare, conflitti, pending) oltre ai colori.
+- Inserimento servizio: 
+    campi minimi titolo, 
+    stato, 
+    agenzia/privato (auto-complete; creazione rapida se non esiste), 
+    riferimento/codice, 
+    nome cliente/gruppo, 
+    operatore agenzia. 
+    Costi: separare “Tariffe” (compenso guida orario, prelevato dall’agenzia ma editabile, calcolo con durata) da “Anticipi/Spese” (ex extra) con importo per persona e calcolo su partecipanti. 
+    Anticipi: descrizione, importo totale, valuta facoltativa, importo per persona, partecipanti, calcolo automatico. 
+    Logistica: data/ora/luogo (anche testo libero), partecipanti, durata. 
+    Documenti: mantenere upload voucher/biglietti/scontrini.
+- Agenzie/Clienti: 
+    funzione “Aggiungi agenzia/privato” con flag agenzia/privato e nome obbligatorio minimo; 
+    completamento dati da back-office; 
+    alert per anagrafiche incomplete ai fini fatturazione.
+- Compensi: 
+    vista riepilogo mese con fatturati/da fatturare; 
+    export Excel opzionale.
+- Gestione servizi (back-office): 
+    griglia con cambia-stato rapido, 
+    modifica, elimina; 
+    campi chiave data, 
+    agenzia, ore/durata, 
+    cliente/riferimento (non località). 
+    Eliminazione fisica con conferma.
+- Fatturazione pro forma: 
+    sezione dedicata; 
+    invio pro forma per agenzia o per singoli servizi selezionati; 
+    righe con cliente/riferimento; 
+- Extra/Spese (back-office): 
+    tabella con flag spesa/anticipo, 
+    importo, n. pezzi, costo unitario; 
+    nuovo extra con scelta spesa/anticipo.
+- Calendari esterni: 
+    sync Google/Microsoft per vedere occupazioni e creare eventi anche da voce/email.
+- Feature voce/email (demo/BIT): 
+    dettatura per creare servizio o appunti con slot data/ora; 
+    parsing email/moduli per precompilare.
+- Flessibilità “black mode”: 
+    consentire cancellazione fisica per non lasciare traccia.
+

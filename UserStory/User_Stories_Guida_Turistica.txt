@@ -1,0 +1,233 @@
+USER STORIES - GUIDELY
+Progetto: Guidely - Gestione Servizi Turistici
+Data: 15 Gennaio 2026
+Target: App Mobile + Backoffice Web per Guide Turistiche
+________________________________________
+
+========================================
+PARTE 1: APP MOBILE GUIDA TURISTICA
+========================================
+________________________________________
+EPIC 1: ONBOARDING E AUTENTICAZIONE
+US-GT-001: Primo Accesso e Configurazione Profilo
+Descrizione: Wizard di primo accesso per configurare profilo e preferenze iniziali.
+Criteri di Accettazione: 
+- [ ] Login tramite Azure AD B2C funzionante 
+- [ ] Wizard onboarding con step chiari 
+Priorità: ALTA | Story Points: 5
+
+________________________________________
+EPIC 2: INSERIMENTO E GESTIONE SERVIZI
+US-GT-033: Dashboard Principale
+Descrizione: Cruscotto principale che mostra KPI e trend (servizi odierni, compensi, fatture da inviare), consente filtri rapidi e azioni contestuali per gestire servizi e fatturazione in modo immediato. Offre anche una vista attività recenti e accesso veloce alle funzioni operative.
+Criteri di Accettazione: 
+- [ ] Card KPI principali: Servizi oggi, Totale compensi mese, Servizi da fatturare, Attività in sospeso 
+- [ ] Filtri data/agenzia/stato che aggiornano KPI e lista attività 
+- [ ] Grafico trend con drill-down verso la lista dettagli 
+- [ ] Tabella attività recenti con paginazione e link dettaglio 
+- [ ] Azioni rapide: Nuovo Servizio, Genera Fattura Proforma, Esporta (con conferme) 
+- [ ] Possibilità di personalizzare e salvare vista preferita 
+- [ ] Permessi: azioni critiche visibili solo a ruoli autorizzati
+Priorità: ALTA | Story Points: 8
+
+US-GT-009: Dettaglio Servizio e Azioni Rapide
+Descrizione: Schermata dettaglio servizio con azioni rapide (chiamata, navigazione, modifica).
+Criteri di Accettazione: - [ ] Tap su servizio in calendario apre scheda dettaglio completa - [ ] Visualizzazione tutti i campi del servizio -  [ ] Pulsante chiamata diretta agenzia (link tel:) - [ ] Pulsante navigazione verso luogo pick-up (integrazione Maps) - [ ] Pulsanti azioni: Modifica | Duplica | Elimina 
+- [ ] Il dettaglio mostra tutti i campi principali del servizio in modo leggibile
+- [ ] I pulsanti chiamata e navigazione avviano le app/azioni esterne correttamente
+- [ ] Le azioni Modifica/Duplica/Elimina eseguono le operazioni con conferma dove necessario
+- [ ] Modifica apre form precompilato; salvataggio aggiorna listing e mostra feedback
+- [ ] Duplica crea una nuova bozza con stessi dati e ID differente
+Priorità: ALTA | Story Points: 5
+
+
+US-GT-007: Inserimento Servizio Manuale Testuale
+Descrizione: Form per inserimento manuale e strutturato di un servizio con salvataggio bozza.
+Criteri di Accettazione: - [ ] Form suddiviso in sezioni logiche (Generale, Logistica, Note, Costi, Documentazione) 
+- [ ] Autocomplete per agenzia da anagrafica esistente 
+- [ ] Date picker per data/ora pick-up 
+- [ ] Integrazione mappa per selezione luogo pick-up 
+- [ ] Link click-to-call per telefoni agenzia inseriti 
+- [ ] Validazione campi obbligatori prima del salvataggio 
+- [ ] Salvataggio come bozza se form incompleto || Inserimento stato Servizio: Confermato, Da confermare, Pending (in attesa di riconferma da parte del cliente), Da fatturare, Fatturato.
+- [ ] Form suddiviso in sezioni chiare e navigabili (Generale, Logistica, Note, Costi, Documentazione)
+- [ ] Validazione client-side per i campi obbligatori con messaggi di errore chiari
+- [ ] Autocomplete funzionante per il campo Agenzia che suggerisce risultati in tempo reale
+- [ ] Possibilità di salvare come bozza e riprendere la compilazione in un secondo momento
+- [ ] Conferma visiva di salvataggio con timestamp e identificativo servizio
+- [ ] Il servizio inserito compare immediatamente nella lista servizi con stato "Confermato" o "Bozza" secondo scelta
+
+EPIC 3: PIANIFICAZIONE E CALENDARIO
+US-GT-008: Visualizzazione Calendario Multi-Vista 
+Descrizione: Calendario multi-vista per visualizzare e navigare i servizi pianificati.
+Criteri di Accettazione: 
+- [ ] Vista giornaliera con timeline oraria - [ ] Vista settimanale con panoramica 7 giorni - 
+- [ ] Vista mensile con indicatori occupazione 
+- [ ] Codifica colori per stati servizio (verde=programmato, giallo=in corso, blu=completato, rosso=conflitto) 
+- [ ] Visualizzazione buffer pre/post servizio in grigio 
+- [ ] Swipe fluido tra viste 
+- [ ] Tap su servizio apre dettaglio
+- [ ] Le viste Giorno/Settimana/Mese mostrano gli eventi con layout coerente e responsivo
+- [ ] Swipe/gesture e pulsanti di navigazione funzionano senza ritardi
+- [ ] I servizi mostrano colore/stato coerente con legenda visibile
+- [ ] Tap su evento apre dettaglio servizio con transizione fluida
+- [ ] Funzione di ricerca veloce per trovare un evento nel calendario
+Priorità: ALTA | Story Points: 8
+ 
+_______________________________________
+US-GT-010: Notifiche Proattive Giornaliere
+Descrizione: Sistema di notifiche proattive per riepiloghi e promemoria pre-servizio.
+Criteri di Accettazione: - [ ] Notifica mattutina (ore 8:00 personalizzabile) con riepilogo servizi giornata - [ ] Notifica 30 min prima di ogni pick-up con dettagli servizio - [ ] Quick action “Avvia navigazione” dalla notifica pre-servizio - [ ] Notifica serale (ore 20:00 personalizzabile) per inserimento extra - [ ] Possibilità di snooze notifica serale - [ ] Storico notifiche consultabile
+- [ ] Notifica mattutina inviata all'orario impostato con riepilogo servizi giornata
+- [ ] Notifiche pre-servizio (30 min) contengono informazioni minime utili e quick action
+- [ ] L'utente può personalizzare orari e tipologie di notifiche dal profilo
+- [ ] Le notifiche supportano snooze e vengono registrate nello storico notifiche
+- [ ] Le notifiche non duplicate per servizi cancellati o modificati successivamente
+Priorità: ALTA | Story Points: 5
+________________________________________
+
+_______________________________________
+US-GT-012: Funzioni Operative Durante Servizio
+Descrizione: Accesso rapido a funzioni operative durante un servizio (note, chiamate, nav).
+Criteri di Accettazione: - 
+- [ ] Quick access a chiamata cliente/agenzia - [ ] Quick access a navigazione (anche se già avviata) - [ ] Possibilità di aggiungere note operative real-time (vocale/testuale) 
+- [ ] Quick access a chiamata e navigazione sempre visibili nella UI durante il servizio
+- [ ] Possibilità di aggiungere note real-time (testuali o vocali) salvate istantaneamente
+- [ ] Le note sono associate al servizio e visibili nello storico del servizio
+- [ ] Funzioni operative non interrompono la sessione principale dell'app
+Priorità: MEDIA | Story Points: 5
+
+
+________________________________________
+EPIC 7: GESTIONE ANAGRAFICHE
+US-GT-017: Gestione Anagrafica Agenzie
+Descrizione: Gestione anagrafiche delle agenzie con creazione/modifica ed export.
+Criteri di Accettazione: - 
+Priorità: ALTA | Story Points: 8
+________________________________________
+EPIC 8: PROFILO E PREFERENZE
+US-GT-020: Gestione Profilo Personale
+Descrizione: Schermata profilo per modifiche personali e preferenze notifiche.
+Criteri di Accettazione: - [ ] Modifica nome, cognome, email, telefono - [ ] Upload/cambio foto profilo - [ ] Modifica lingua interfaccia - [ ] Modifica buffer orari default (15/30/45/60 min) - [ ] Modifica orari notifiche (mattutina 7-10, serale 18-22) - [ ] Attivazione/disattivazione notifiche per tipo - [ ] Toggle sincronizzazione Outlook calendario - [ ] Salvataggio immediato modifiche
+- [ ] Tutte le modifiche al profilo vengono salvate immediatamente con feedback
+- [ ] Upload foto profilo supportato e ridimensionato correttamente
+- [ ] Toggle notifiche e sincronizzazione calendario applicati e salvati
+- [ ] Verifiche di formattazione per email/telefono applicate al salvataggio
+Priorità: MEDIA | Story Points: 5
+________________________________________
+US-GT-021: Sicurezza e Autenticazione
+Descrizione: Impostazioni di sicurezza con cambio password e gestione sessioni.
+Criteri di Accettazione: - [ ] Cambio password con validazione robustezza - [ ] Attivazione/disattivazione autenticazione biometrica - [ ] Visualizzazione sessioni attive su dispositivi - [ ] Possibilità di disconnettere sessioni remote - [ ] Timeout automatico sessione configurabile - [ ] Log accessi recenti consultabile
+Priorità: MEDIA | Story Points: 8
+________________________________________
+
+========================================
+PARTE 2: BACKOFFICE WEB
+========================================
+________________________________________
+EPIC 9: GESTIONE COMPENSI E REPORTISTICA
+US-GT-022: Visualizzazione Riepilogo Compensi Mensili
+Descrizione: Riepilogo mensile dei compensi ricevuti con esportazione e filtri per mese/anno.
+Criteri di Accettazione: - 
+Priorità: ALTA | Story Points: 8
+________________________________________
+US-GT-023: Gestione Fatturazione Proforma
+Descrizione: Dashboard e strumenti per generare e inviare fatture proforma alle agenzie.
+Criteri di Accettazione: - [ ] Dashboard in testa con card riepilogative: Card "Da Fatturare": Numero servizi da fatturare, Totale importo da fatturare, Suddivisione per numero agenzie, Card "Già Fatturati": Numero servizi fatturati nel periodo, Totale importo fatturato, Periodo di riferimento visualizzato - [ ] Sezione filtri con: Dropdown selezione agenzia (con opzione "Tutte le agenzie"), Dropdown stato servizio: "Da Fatturare", "Fatturato", "Tutti", Range date opzionale (default: mese corrente) - [ ] Tabella risultati raggruppata per Agenzia con struttura: Header agenzia con: Nome agenzia, Numero servizi, Totale importo agenzia, Pulsante "Invia Fattura Proforma" per singola agenzia, Lista servizi dell'agenzia con colonne: Data servizio, Descrizione, Costo base, Extra, Totale, Stato - [ ] Visualizzazione dati aggregati per agenzia (subtotale) - [ ] Possibilità di espandere/collassare lista servizi per agenzia - [ ] Checkbox selezione multipla servizi per fatturazione personalizzata - [ ] Pulsante "Genera Fattura Proforma" per selezione singola agenzia - [ ] Pulsante "Invia Tutte Fatture Da Fatturare" in fondo alla pagina (floating action button) - [ ] Conferma prima dell'invio massivo con riepilogo agenzie coinvolte - [ ] Generazione PDF fattura proforma con: Dati guida turistica, Dati agenzia destinataria, Elenco servizi dettagliato, Calcolo totali (base + extra), Data emissione, Numero progressivo fattura proforma - [ ] Invio email automatico con PDF allegato all'indirizzo agenzia - [ ] Aggiornamento automatico stato servizi a "Fatturato" dopo invio - [ ] Log storico invii fatture (data, agenzia, importo, numero fattura) - [ ] Possibilità di ri-scaricare fatture già inviate da storico - [ ] Indicatore visivo di invio riuscito/fallito - [ ] Gestione errori invio email con retry manuale
+- [ ] Le card riepilogative mostrano numeri e importi coerenti con i dati sottostanti
+- [ ] Filtri per agenzia e range date aggiornano le tabelle e subtotali
+- [ ] Invio fattura proforma genera PDF conforme al template e aggiorna stato
+- [ ] Conferma prima dell'invio massivo mostra riepilogo agenzie e importi
+Priorità: ALTA | Story Points: 13
+________________________________________
+EPIC 10: GESTIONE SERVIZI (CRUD)
+US-GT-024: Ricerca e Gestione Servizi
+Descrizione: Interfaccia di ricerca e gestione completa del catalogo servizi (CRUD).
+Criteri di Accettazione: - [ ] Sezione filtri di ricerca con: Dropdown selezione agenzia (con opzione "Tutte le agenzie"), Date picker per data inizio e data fine, Dropdown stato servizio: "Tutti", "Confermato", "Da confermare", "Pending", "Da fatturare", "Fatturato", Pulsante "Cerca" per applicare filtri, Pulsante "Reset" per pulire filtri - [ ] Tabella risultati servizi con colonne: Data servizio, Agenzia, Descrizione servizio, Località, Costo base, Extra, Totale, Stato (badge colorato), Azioni - [ ] Colonna Azioni con pulsanti quick action: Pulsante "Modifica" (icona matita) - apre form modifica servizio, Pulsante "Elimina" (icona cestino) - richiede conferma prima eliminazione, Pulsante "Extra" (icona €) - apre dialog gestione extra servizio, Dropdown "Cambia Stato" - permette cambio rapido stato servizio - [ ] Cambio stato rapido con dropdown inline: Opzioni disponibili: Confermato, Da confermare, Pending, Da fatturare, Fatturato, Aggiornamento immediato al cambio selezione, Feedback visivo conferma cambio stato - [ ] Dialog conferma eliminazione con: Visualizzazione dati servizio da eliminare, Warning se servizio ha extra associati, Pulsante "Conferma Eliminazione", Pulsante "Annulla" - [ ] Form modifica servizio: Tutti i campi editabili del servizio, Validazione campi obbligatori, Pulsante "Salva Modifiche", Pulsante "Annulla" - [ ] Dialog gestione extra: Lista extra associati al servizio, Possibilità di aggiungere nuovo extra, Possibilità di modificare extra esistente, Possibilità di eliminare extra, Visualizzazione subtotale extra - [ ] Paginazione risultati con: Selezione numero risultati per pagina (10/25/50/100), Navigazione pagine precedente/successiva, Indicatore pagina corrente / totale pagine - [ ] Contatore totale servizi trovati in base ai filtri - [ ] Pulsante "Nuovo Servizio" per inserimento rapido - [ ] Export risultati ricerca in CSV/Excel - [ ] Ordinamento colonne tabella (click su header colonna) - [ ] Messaggi di feedback per operazioni: Successo modifica/eliminazione, Errori validazione, Conferme stato cambiato
+- [ ] Filtri e reset funzionano correttamente e sono veloci su dataset realistico
+- [ ] Azioni Modifica/Elimina/Extra funzionano con conferme e feedback appropriati
+- [ ] Paginazione e ordinamento mostrano indici e contatori corretti
+- [ ] Export CSV/Excel esporta tutti i campi visibili e subtotali per pagina
+Priorità: ALTA | Story Points: 13
+________________________________________
+US-GT-025: Gestione Dettagliata Extra per Servizio
+Descrizione: Vista dettagliata degli extra associati a un servizio con gestione completa.
+Criteri di Accettazione: - [ ] Visualizzazione in testa alla pagina: Codice servizio (ID univoco), Titolo/Descrizione servizio, Data servizio, Agenzia associata, Costo base servizio - [ ] Sezione informativa riepilogativa con: Numero totale extra inseriti, Totale importo extra, Totale complessivo (costo base + extra) - [ ] Tabella elenco extra con colonne: Descrizione Extra (campo testuale descrittivo), Importo Extra (formato valuta €), Fornitore (nome fornitore/descrizione), Data spesa (data sostenimento spesa), Azioni - [ ] Colonna Azioni per ogni riga con: Pulsante "Elimina" (icona cestino) - richiede conferma eliminazione - [ ] Pulsante "Nuovo Extra" posizionato sopra la tabella a destra: Apre dialog/form inserimento nuovo extra, Shortcut tastiera disponibile (es. Ctrl+N) - [ ] Dialog/Form "Nuovo Extra" con campi: Campo "Descrizione Extra" (obbligatorio, max 200 caratteri), Campo "Importo Extra" (obbligatorio, validazione numerica, formato €), Campo "Fornitore" (opzionale, max 100 caratteri), Campo "Data spesa" (obbligatorio, date picker, default: data odierna), Campo "Note" (opzionale, textarea max 500 caratteri), Pulsante "Salva", Pulsante "Annulla" - [ ] Dialog conferma eliminazione extra con: Visualizzazione descrizione e importo extra da eliminare, Warning: "L'eliminazione è irreversibile", Pulsante "Conferma Eliminazione", Pulsante "Annulla" - [ ] Validazioni e controlli: Importo extra deve essere numero positivo maggiore di 0, Descrizione extra obbligatoria e non vuota, Data spesa non può essere futura, Alert se tentativo di lasciare pagina con modifiche non salvate - [ ] Calcolo automatico e aggiornamento real-time di: Subtotale extra (somma tutti gli importi), Totale complessivo servizio (base + extra), Contatore numero extra - [ ] Ordinamento tabella extra: Per data spesa (default: più recente), Per importo (crescente/decrescente), Per descrizione (alfabetico) - [ ] Messaggi feedback operazioni: Successo inserimento nuovo extra, Successo eliminazione extra, Errori validazione con descrizione chiara - [ ] Pulsante "Torna alla Lista Servizi" per tornare alla ricerca servizi - [ ] Indicatore visivo se servizio ha 0 extra (placeholder "Nessun extra registrato per questo servizio") - [ ] Export elenco extra in PDF/Excel per documentazione - [ ] Gestione permessi: Solo owner servizio o admin possono gestire extra
+- [ ] Header servizio mostra chiaramente ID, titolo, data e agenzia
+- [ ] Table extra supporta ordinamento e filtri base (data/importo)
+- [ ] Il dialog "Nuovo Extra" valida i campi e impedisce salvataggi invalidi
+- [ ] Eliminazione extra richiede conferma ed è irreversibile
+- [ ] Se vuoi, applico automaticamente queste proposte al file User_Stories_Guida_Turistica.txt e rigenero il Word aggiornato. In alternativa posso esportare solo le proposte in un file separato per tua revisione (già creato qui).
+Priorità: ALTA | Story Points: 8
+________________________________________
+EPIC 11: BACKOFFICE OPERATIONS E AMMINISTRAZIONE
+US-GT-026: Accesso Backoffice e Autenticazione
+Descrizione: Accesso sicuro per utenti backoffice (admin, contabilità, supporto) con Single Sign-On e controllo ruoli.
+Criteri di Accettazione: - [ ] Login tramite account aziendale (SSO/Azure AD) o credenziali locali - [ ] Gestione ruoli e permessi (Admin, Contabilità, Operatore) - [ ] Recovery password e autenticazione a due fattori per ruoli sensibili - [ ] Messaggi di errore chiari in caso di credenziali errate - [ ] Timeout sessione e possibilità di disconnessione forzata da admin
+Priorità: ALTA | Story Points: 5
+
+US-GT-027: Dashboard Backoffice
+Descrizione: Cruscotto principale con KPI, grafici e accesso rapido alle funzioni operative (gestione servizi, fatturazione, anagrafiche).
+Criteri di Accettazione: - [ ] Card KPI principali: Servizi da processare, Fatture da inviare, Totali mese, Compensi in attesa - [ ] Grafico trend mensile e tabella ultima attività - [ ] Filtri rapidi per periodo e agenzia - [ ] Link diretti ad azioni rapide: Genera Fatture, Esporta, Apri gestione servizi - [ ] Possibilità di personalizzare le card e salvare viste preferite
+Priorità: ALTA | Story Points: 8
+
+US-GT-028: Inserimento/Modifica Servizio (Backoffice)
+Descrizione: Interfaccia web per inserire e modificare servizi in massa o singolarmente con campi estesi per backoffice.
+Criteri di Accettazione: - [ ] Form completo con tutti i campi necessari (cliente, agenzia, date, costi, note, documenti) - [ ] Validazioni server-side e client-side, salvataggio bozza e importazione CSV per inserimenti bulk - [ ] Anteprima servizio e conferma prima del salvataggio definitivo - [ ] Audit log per modifiche effettuate (utente, timestamp, campi modificati) - [ ] Possibilità di assegnare servizio a operatore o guidare workflow di approvazione
+Priorità: ALTA | Story Points: 13
+
+US-GT-029: Gestione Anagrafiche Agenzie (Lista)
+Descrizione: Lista anagrafiche agenzie con ricerca avanzata, filtri e azioni rapide (modifica, elimina, esporta).
+Criteri di Accettazione: - [ ] Lista con ricerca testo e filtri per città/paese/PIva - [ ] Paginazione e ordinamento per colonne - [ ] Pulsanti azione: Modifica, Elimina (con conferma), Esporta CSV - [ ] Indicatore se agenzia ha servizi associati e warning in caso di cancellazione - [ ] Export selezione multipla e possibilità di aggiornamento massivo di campo
+Priorità: ALTA | Story Points: 8
+
+US-GT-030: Nuova Anagrafica Agenzia (Backoffice)
+Descrizione: Form di creazione anagrafica agenzia con validazioni e controllo duplicati.
+Criteri di Accettazione: - [ ] Form con campi: Nome, Referente, Telefono, Email, Indirizzo, Città, CAP, Partita IVA/Codice Fiscale, Note - [ ] Controllo duplicati su Nome/Partita IVA con warning e suggerimenti - [ ] Validazione formato email/telefono e richiesta campi obbligatori - [ ] Salvataggio rapido e redirect al dettaglio dell'agenzia
+Priorità: ALTA | Story Points: 5
+
+US-GT-031: Gestione Fatturazione Avanzata (Backoffice)
+Descrizione: Pannello per generazione, revisione e invio fatture/proforma con gestione template e storico invii.
+Criteri di Accettazione: - [ ] Possibilità di creare template fattura e associare dati guida/agenzia - [ ] Sezione revisione con anteprima PDF e possibilità di modificare descrizioni/price line prima dell'invio - [ ] Invio email con allegato PDF e notifica di successo/errore - [ ] Cronologia invii con stato, numero fattura e possibilità di ristampa - [ ] Supporto per invio massivo per agenzie selezionate con preview e conferma
+Priorità: ALTA | Story Points: 13
+
+US-GT-032: Calendario Backoffice e Assegnazione Operatori
+Descrizione: Calendario in modalità backoffice per visualizzare tutti i servizi, assegnare operatori e gestire conflitti.
+Criteri di Accettazione: - [ ] Vista mensile/settimanale/giornaliera con filtri per agenzia e operatore - [ ] Drag & drop per riassegnare data/orario o operatore - [ ] Segnalazione conflitti e suggerimenti per riassegnazione - [ ] Esportazione calendario in CSV/iCal per operatori - [ ] Permessi differenziati: solo admin può effettuare riassegnazioni massicce
+Priorità: MEDIA | Story Points: 8
+
+RIEPILOGO E ROADMAP
+
+PARTE 1 - APP MOBILE:
+- EPIC 1: Onboarding e Autenticazione (2 US - 8 SP)
+- EPIC 2: Inserimento e Gestione Servizi (1 US - 8 SP)
+- EPIC 3: Pianificazione e Calendario (2 US - 13 SP)
+- EPIC 4: Gestione Operativa Servizi (2 US - 10 SP)
+- EPIC 5: Gestione Extra e Spese (2 US - 8 SP)
+- EPIC 6: Ricerca e Storico (1 US - 8 SP)
+- EPIC 7: Gestione Anagrafiche (1 US - 8 SP)
+- EPIC 8: Profilo e Preferenze (2 US - 13 SP)
+Totale App Mobile: 13 User Stories - 76 Story Points
+
+PARTE 2 - BACKOFFICE WEB:
+- EPIC 9: Gestione Compensi e Reportistica (2 US - 21 SP)
+- EPIC 10: Gestione Servizi CRUD (2 US - 21 SP)
+Totale Backoffice Web: 4 User Stories - 42 Story Points
+
+TOTALE PROGETTO: 17 User Stories - 118 Story Points
+
+Distribuzione per Priorità
+PRIORITÀ ALTA (MVP - Minimum Viable Product): 
+App Mobile: US-001, US-007, US-008, US-009, US-010, US-013, US-014, US-017
+Backoffice: US-022, US-023, US-024, US-025
+Story Points Totali MVP: 101
+Sprint stimati: 5-6 sprint (assumendo velocity 20 SP/sprint)
+
+PRIORITÀ MEDIA (Release 1.1): 
+App Mobile: US-002, US-012, US-015, US-016, US-020, US-021
+Story Points Totali R1.1: 39
+Sprint stimati: 2 sprint
+
+PRIORITÀ BASSA (Backlog futuro): 
+(Nessuna)
+Story Points Totali Backlog: 0

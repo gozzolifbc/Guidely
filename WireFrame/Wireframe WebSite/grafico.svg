@@ -1,0 +1,62 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chartTitle desc">
+  <title id="chartTitle">Grafico a barre: Servizi erogati negli ultimi 30 giorni</title>
+  <desc id="desc">Un grafico a barre verticali che mostra il numero di servizi erogati divisi per categoria nell'ultimo mese.</desc>
+
+  <rect x="0" y="0" width="600" height="400" fill="#ffffff"/>
+
+  <text x="300" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#333">
+    Servizi Erogati (Anno in corso)
+  </text>
+
+  <g font-family="Arial, sans-serif" font-size="12" fill="#666">
+    <line x1="50" y1="50" x2="550" y2="50" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="55" text-anchor="end">60</text>
+
+    <line x1="50" y1="100" x2="550" y2="100" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="105" text-anchor="end">50</text>
+
+    <line x1="50" y1="150" x2="550" y2="150" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="155" text-anchor="end">40</text>
+
+    <line x1="50" y1="200" x2="550" y2="200" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="205" text-anchor="end">30</text>
+
+    <line x1="50" y1="250" x2="550" y2="250" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="255" text-anchor="end">20</text>
+
+    <line x1="50" y1="300" x2="550" y2="300" stroke="#e0e0e0" stroke-dasharray="4"/>
+    <text x="40" y="305" text-anchor="end">10</text>
+
+    <line x1="50" y1="350" x2="550" y2="350" stroke="#333" stroke-width="1"/>
+    <text x="40" y="355" text-anchor="end">0</text>
+  </g>
+
+  <g>
+    <rect x="85" y="125" width="70" height="225" fill="#4285F4" rx="4">
+      <title>Gennaio: 45</title>
+    </rect>
+    <text x="120" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4285F4" font-weight="bold">45</text>
+
+    <rect x="210" y="75" width="70" height="275" fill="#34A853" rx="4">
+      <title>Febbraio: 55</title>
+    </rect>
+    <text x="245" y="70" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#34A853" font-weight="bold">55</text>
+
+    <rect x="335" y="160" width="70" height="190" fill="#FBBC05" rx="4">
+      <title>Marzo: 38</title>
+    </rect>
+    <text x="370" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#FBBC05" font-weight="bold">38</text>
+
+    <rect x="460" y="240" width="70" height="110" fill="#EA4335" rx="4">
+      <title>aprile: 22</title>
+    </rect>
+    <text x="495" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#EA4335" font-weight="bold">22</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="12" fill="#333" text-anchor="middle">
+    <text x="120" y="375">Gennaio</text>
+    <text x="245" y="375">Febbraio</text>
+    <text x="370" y="375">Marzo</text>
+    <text x="495" y="375">Aprile</text>
+  </g>
+</svg>

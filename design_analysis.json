@@ -1,0 +1,281 @@
+[
+  {
+    "file": "homapage_app.png",
+    "dimensions": {
+      "width": 441,
+      "height": 807
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 15.44
+      },
+      {
+        "hex": "#060606",
+        "rgb": [
+          6,
+          6,
+          6
+        ],
+        "percentage": 0.88
+      },
+      {
+        "hex": "#e6e5e5",
+        "rgb": [
+          230,
+          229,
+          229
+        ],
+        "percentage": 0.85
+      }
+    ]
+  },
+  {
+    "file": "detail_app.png",
+    "dimensions": {
+      "width": 439,
+      "height": 812
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 17.75
+      },
+      {
+        "hex": "#9368b7",
+        "rgb": [
+          147,
+          104,
+          183
+        ],
+        "percentage": 1.49
+      },
+      {
+        "hex": "#0a0a0b",
+        "rgb": [
+          10,
+          10,
+          11
+        ],
+        "percentage": 0.71
+      },
+      {
+        "hex": "#313537",
+        "rgb": [
+          49,
+          53,
+          55
+        ],
+        "percentage": 0.53
+      },
+      {
+        "hex": "#0f1011",
+        "rgb": [
+          15,
+          16,
+          17
+        ],
+        "percentage": 0.52
+      }
+    ]
+  },
+  {
+    "file": "login.png",
+    "dimensions": {
+      "width": 396,
+      "height": 806
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 8.1
+      },
+      {
+        "hex": "#9368b7",
+        "rgb": [
+          147,
+          104,
+          183
+        ],
+        "percentage": 2.48
+      }
+    ]
+  },
+  {
+    "file": "login_writefield.png",
+    "dimensions": {
+      "width": 419,
+      "height": 810
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 12.19
+      },
+      {
+        "hex": "#d1d3d9",
+        "rgb": [
+          209,
+          211,
+          217
+        ],
+        "percentage": 3.42
+      },
+      {
+        "hex": "#9368b7",
+        "rgb": [
+          147,
+          104,
+          183
+        ],
+        "percentage": 2.3
+      },
+      {
+        "hex": "#9064b5",
+        "rgb": [
+          144,
+          100,
+          181
+        ],
+        "percentage": 1.23
+      }
+    ]
+  },
+  {
+    "file": "signin.png",
+    "dimensions": {
+      "width": 410,
+      "height": 812
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 11.82
+      },
+      {
+        "hex": "#9368b7",
+        "rgb": [
+          147,
+          104,
+          183
+        ],
+        "percentage": 2.36
+      },
+      {
+        "hex": "#080809",
+        "rgb": [
+          8,
+          8,
+          9
+        ],
+        "percentage": 0.7
+      },
+      {
+        "hex": "#353535",
+        "rgb": [
+          53,
+          53,
+          53
+        ],
+        "percentage": 0.65
+      }
+    ]
+  },
+  {
+    "file": "signup.png",
+    "dimensions": {
+      "width": 438,
+      "height": 814
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 17.62
+      },
+      {
+        "hex": "#9368b7",
+        "rgb": [
+          147,
+          104,
+          183
+        ],
+        "percentage": 2.13
+      },
+      {
+        "hex": "#e8f1f3",
+        "rgb": [
+          232,
+          241,
+          243
+        ],
+        "percentage": 1.76
+      },
+      {
+        "hex": "#8f62b4",
+        "rgb": [
+          143,
+          98,
+          180
+        ],
+        "percentage": 1.22
+      }
+    ]
+  },
+  {
+    "file": "signup_writefield.png",
+    "dimensions": {
+      "width": 438,
+      "height": 816
+    },
+    "dominant_colors": [
+      {
+        "hex": "#000000",
+        "rgb": [
+          0,
+          0,
+          0
+        ],
+        "percentage": 17.22
+      },
+      {
+        "hex": "#d1d3d9",
+        "rgb": [
+          209,
+          211,
+          217
+        ],
+        "percentage": 3.13
+      }
+    ]
+  }
+]

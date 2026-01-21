@@ -1,0 +1,301 @@
+<mxfile host="65bd71144e">
+    <diagram id="Wireframe-GT-001" name="Wireframe US-GT-001">
+        <mxGraphModel dx="1026" dy="395" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="screen2" value="2. Wizard: Registrazione Guida (1/3)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;shadow=0;strokeColor=#c8c6c4;fillColor=#f3f2f1;fontFamily=Segoe UI;" parent="1" vertex="1">
+                    <mxGeometry x="270" y="40" width="228" height="1070" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card7" value="Consensi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="5" y="910" width="210" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_cb1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="10" y="28" width="12" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_lbl1" value="Privacy*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=9;fontColor=#323130;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="28" y="26" width="80" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_cb2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="10" y="52" width="12" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_lbl2" value="Termini*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=9;fontColor=#323130;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="28" y="50" width="80" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_cb3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="10" y="76" width="12" height="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c7_lbl3" value="Marketing" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=9;fontColor=#323130;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="28" y="74" width="80" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec7" value="Consensi" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="s2_card7" vertex="1">
+                    <mxGeometry x="10" y="10" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card5" value="Abilitazione Guida" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="740" width="200" height="155" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_l_lic" value="N. licenza*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="22" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_i_lic" value="12345" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="38" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_l_reg" value="Ente/Regione*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="105" y="22" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_i_reg" value="Lazio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="105" y="38" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_reg_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="170" y="38" width="18" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_l_cert" value="Certificato*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="66" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_btn_cert" value="Carica file" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;fontFamily=Segoe UI;fontSize=10;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="82" width="180" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_l_exp" value="Scadenza (opz.)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="110" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c5_i_exp" value="GG/MM/AAAA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card5" vertex="1">
+                    <mxGeometry x="10" y="126" width="180" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="558" width="200" height="175" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_l_type" value="Tipo*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="22" width="60" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_i_type" value="Carta identità" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="38" width="180" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_type_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="170" y="38" width="18" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_l_num" value="N. documento*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="66" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_i_num" value="AA1234567" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="82" width="110" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_l_exp" value="Scadenza*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="130" y="66" width="70" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_i_exp" value="GG/MM/AAAA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="128" y="82" width="60" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_l_front" value="Fronte*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="110" width="60" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_btn_front" value="Carica file" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;fontFamily=Segoe UI;fontSize=10;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="10" y="126" width="80" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_l_back" value="Retro*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="110" y="110" width="60" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c4_btn_back" value="Carica file" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;fontFamily=Segoe UI;fontSize=10;" parent="s2_card4" vertex="1">
+                    <mxGeometry x="110" y="126" width="80" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="375" width="200" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_l_addr" value="Indirizzo*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="10" y="22" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_i_addr" value="Via ..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="10" y="38" width="180" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_l_cap" value="CAP*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="10" y="66" width="60" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_l_city" value="Città*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="80" y="66" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_i_city" value="Roma" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="80" y="86" width="110" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_l_prov" value="Provincia" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="10" y="110" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_i_prov" value="RM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="10" y="126" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_prov_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="75" y="126" width="18" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_l_country" value="Paese*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="105" y="110" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_i_country" value="Italia" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="105" y="126" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_country_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="170" y="126" width="18" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c3_i_cap" value="00100" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card3" vertex="1">
+                    <mxGeometry x="15" y="82" width="60" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card2" value="Contatti" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="220" width="200" height="145" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_l_email" value="Email*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="10" y="22.785714285714285" width="80" height="14.499999999999998" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_i_email" value="m.rossi@guidely.it" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;fontColor=#323130;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="10" y="39.357142857142854" width="180" height="24.857142857142858" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_lock" value="lock" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="160" y="39.357142857142854" width="30" height="24.857142857142858" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_l_tel" value="Telefono*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="10" y="68.35714285714286" width="80" height="14.499999999999998" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_i_tel" value="+39 333 1234567" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="10" y="84.92857142857143" width="180" height="24.857142857142858" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_chk" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="10" y="115.99999999999999" width="12" height="12.428571428571429" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_chk_lbl" value="WhatsApp" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#323130;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="28" y="113.92857142857143" width="70" height="16.57142857142857" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c2_toggle" value="ON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=9;" parent="s2_card2" vertex="1">
+                    <mxGeometry x="155" y="111.85714285714285" width="35" height="18.642857142857142" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_card1" value="Anagrafica" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=10;fontStyle=1;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="50" width="200" height="165" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_l_nome" value="Nome*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="22" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_i_nome" value="Mario" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="38" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_l_cognome" value="Cognome*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="105" y="22" width="80" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_i_cognome" value="Rossi" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="105" y="38" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_l_dob" value="Data di nascita*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="66" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_i_dob" value="GG/MM/AAAA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="82" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_l_cf" value="Codice Fiscale*" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="105" y="66" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_i_cf" value="RSSMRA..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="105" y="82" width="85" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_l_nat" value="Nazionalità" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=9;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="110.00000000000001" width="90" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_i_nat" value="Italiana" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="10" y="126.00000000000001" width="180" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_c1_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="s2_card1" vertex="1">
+                    <mxGeometry x="170" y="126.00000000000001" width="18" height="24" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_hint" value="Form completa (input reali)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="30" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec2" value="Contatti" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="screen2" vertex="1">
+                    <mxGeometry x="19" y="221" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec1" value="Dati personali" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="screen2" vertex="1">
+                    <mxGeometry x="19" y="56" width="200" height="14" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec3" value="Residenza" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="screen2" vertex="1">
+                    <mxGeometry x="22" y="377" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec4" value="Documento d&#39;identità" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="screen2" vertex="1">
+                    <mxGeometry x="18" y="558" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_sec5" value="Abilitazione guida" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=Segoe UI;fontSize=11;fontStyle=1;fontColor=#323130;" parent="screen2" vertex="1">
+                    <mxGeometry x="22" y="744" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s2_btn" value="Salva e Continua  &gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=11;" parent="screen2" vertex="1">
+                    <mxGeometry x="10" y="1030" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="screen2" target="screen3" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="screen3" value="3. Wizard: Buffer (2/3)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;shadow=0;strokeColor=#c8c6c4;fillColor=#f3f2f1;fontFamily=Segoe UI;" parent="1" vertex="1">
+                    <mxGeometry x="550" y="40" width="220" height="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_title" value="Buffer Default avviso fra appuntamenti" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=11;fontFamily=Segoe UI;fontColor=#323130;" parent="screen3" vertex="1">
+                    <mxGeometry x="10" y="24" width="200" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_card15" value="15 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=11;" parent="screen3" vertex="1">
+                    <mxGeometry x="10" y="60" width="200" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_card30" value="30 min (selezionata)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f1fb;strokeColor=#106ebe;arcSize=12;fontFamily=Segoe UI;fontSize=11;" parent="screen3" vertex="1">
+                    <mxGeometry x="10" y="110" width="200" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_card45" value="45 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=11;" parent="screen3" vertex="1">
+                    <mxGeometry x="10" y="160" width="200" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_card60" value="60 min" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;fontFamily=Segoe UI;fontSize=11;" parent="screen3" vertex="1">
+                    <mxGeometry x="10" y="210" width="200" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="s3_btn" value="Avanti  &gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=11;" parent="screen3" vertex="1">
+                    <mxGeometry x="25" y="290" width="170" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="screen3" target="screen4" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="screen4" value="4. Wizard: Config (3/3)" style="swimlane;whiteSpace=wrap;html=1;rounded=1;shadow=0;strokeColor=#c8c6c4;fillColor=#f3f2f1;fontFamily=Segoe UI;" parent="1" vertex="1">
+                    <mxGeometry x="820" y="40" width="220" height="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_l_lang" value="Lingua interfaccia" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="50" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_i_lang" value="Italiano" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="70" width="200" height="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_lang_chev" value="▼" style="text;html=1;strokeColor=none;fillColor=none;align=right;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="screen4" vertex="1">
+                    <mxGeometry x="190" y="70" width="18" height="26" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_l_notif" value="Preferenze notifiche" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=10;fontColor=#605e5c;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="110" width="200" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_row_push" value="Notifiche Push" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="130" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_t_push" value="ON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=9;" parent="screen4" vertex="1">
+                    <mxGeometry x="170" y="136" width="35" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_row_email" value="Promemoria Email" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="168" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_t_email" value="OFF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;fontColor=#323130;fontFamily=Segoe UI;fontSize=9;" parent="screen4" vertex="1">
+                    <mxGeometry x="170" y="174" width="35" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_row_srv" value="Aggiornamenti di servizio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#c8c6c4;arcSize=12;align=left;verticalAlign=middle;spacingLeft=8;fontFamily=Segoe UI;fontSize=10;" parent="screen4" vertex="1">
+                    <mxGeometry x="10" y="206" width="200" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_t_srv" value="ON" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=9;" parent="screen4" vertex="1">
+                    <mxGeometry x="170" y="212" width="35" height="18" as="geometry"/>
+                </mxCell>
+                <mxCell id="s4_btn" value="Completa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#106ebe;strokeColor=#106ebe;fontColor=#ffffff;fontFamily=Segoe UI;fontSize=11;" parent="screen4" vertex="1">
+                    <mxGeometry x="25" y="290" width="170" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="screen4" target="screen5" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="screen5" value="5. Dashboard" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1080" y="40" width="200" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_msg" value="Benvenuta Emma!" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="screen5" vertex="1">
+                    <mxGeometry x="20" y="100" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="s5_menu" value="[Home] [Agenda] [Profilo]" style="text;html=1;align=center;verticalAlign=bottom;whiteSpace=wrap;rounded=0;" parent="screen5" vertex="1">
+                    <mxGeometry y="320" width="200" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

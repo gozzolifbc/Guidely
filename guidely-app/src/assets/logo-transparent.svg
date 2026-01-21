@@ -1,0 +1,53 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGradientTransparent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1D3557;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ECDC4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Logo principale centrato -->
+  <g transform="translate(200, 200)">
+    <!-- Cerchio esterno con monumenti -->
+    <circle cx="0" cy="0" r="120" fill="none" stroke="#5FBEBD" stroke-width="4" opacity="0.3"/>
+    
+    <!-- Silhouette monumenti -->
+    <g transform="rotate(-45)">
+      <rect x="90" y="-8" width="25" height="16" fill="#1D3557" opacity="0.5"/>
+    </g>
+    
+    <g transform="rotate(45)">
+      <path d="M 105 -15 L 110 15 L 115 15 L 120 -15 L 112.5 -20 Z" fill="#1D3557" opacity="0.5"/>
+    </g>
+    
+    <g transform="rotate(135)">
+      <rect x="95" y="-5" width="30" height="10" fill="#1D3557" opacity="0.5"/>
+    </g>
+    
+    <g transform="rotate(-135)">
+      <circle cx="105" cy="0" r="8" fill="#1D3557" opacity="0.5"/>
+    </g>
+    
+    <!-- Segnaposto principale con gradiente -->
+    <g transform="translate(0, -20)">
+      <!-- Forma del pin -->
+      <path d="M 0 -50 C -20 -50 -37 -33 -37 -13 C -37 13 0 50 0 50 C 0 50 37 13 37 -13 C 37 -33 20 -50 0 -50 Z" 
+            fill="url(#logoGradientTransparent)"
+            filter="drop-shadow(0 8px 16px rgba(0,0,0,0.2))"/>
+      
+      <!-- Checkmark bianco -->
+      <path d="M -15 -20 L -5 -10 L 15 -30" 
+            stroke="white" 
+            stroke-width="6" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            fill="none"/>
+    </g>
+    
+    <!-- Punti cardinali della bussola -->
+    <circle cx="0" cy="-110" r="5" fill="#5FBEBD"/>
+    <circle cx="110" cy="0" r="5" fill="#5FBEBD"/>
+    <circle cx="0" cy="110" r="5" fill="#5FBEBD"/>
+    <circle cx="-110" cy="0" r="5" fill="#5FBEBD"/>
+  </g>
+</svg>
